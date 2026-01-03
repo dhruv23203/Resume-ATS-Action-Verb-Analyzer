@@ -1,0 +1,10 @@
+nltk==3.8.1
+spacy==3.7.2
+textstat==0.7.3
+pandas==2.1.4
+scikit-learn==1.4.0
+streamlit==1.29.0
+fastapi==0.109.0
+uvicorn==0.27.0
+python-multipart==0.0.6
+
